@@ -1,0 +1,2 @@
+# Circularity-vs.-Margin-Analyzing-Carbon-Footprint-Pricing-and-Supply-Chain-Trade-Offs-in-Apparel
+End-to-end business analytics capstone examining the trade-offs between apparel carbon emissions, sustainable pricing premiums, and supply chain efficiency. Built with SQL, Python, and Power BI using an AI-assisted, human-verified workflow to deliver actionable decarbonization insights for retail brands.
